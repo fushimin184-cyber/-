@@ -1,0 +1,8 @@
+{
+  "name": "Remix YUSHI 医学本科年度成长套餐宣传画报",
+  "description": "YUSHI 2026 海外医学本科 12 个月年度成长套餐高精数字宣传手册",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
